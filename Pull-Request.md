@@ -1,7 +1,7 @@
 Requirements:
 
 * **Retweet** our tweet.
-* Create a repository for your plugin (you can **fork** our repository and start there).
+* Create a repository for your plugin (you can **fork** [our repository](https://github.com/bahamta-webpay/plugin-template) and start there).
 
 Now you need to fork this repository, edit README.md and add your information there. If your favorite platform is not listed, you can add it to the propper section (remember to preserve alphabetic sort).
 
