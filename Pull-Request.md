@@ -7,7 +7,7 @@ Now you need to fork this repository, edit README.md and add your information th
 
 The format to add your data under a platform name:
 ```
-* [Name] - [Your twitter ID] - [Link to your repo]
+* YOUR NAME - [Twitter](LINK TO YOUR TWITTER) - [Repository](LINK TO YOUR REPOSITORY)
 ```
 
 After that, you can go to _pull request_ tab of this repository and send us a pull request and wait for our team to accept it if it's possible.
