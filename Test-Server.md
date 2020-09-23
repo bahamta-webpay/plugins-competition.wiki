@@ -5,7 +5,7 @@
 سرویس تستی وب‌پی در آدرس <code>testwebpay.bahamta.com</code> قابل دسترس است. برای استفاده از آن مراحل زیر را انجام دهید:
 
 <ul>
-<li>در پنل سرویس تستی وارد شوید: <a href="https://testwebpay.bahamta.com/panel" target="_blank_"><code>testwebpay.bahamta.com/panel</code></a></li>
+<li>در پنل سرویس تستی وارد شوید: <a href="https://testwebpay.bahamta.com/panel" target="_blank"><code>testwebpay.bahamta.com/panel</code></a></li>
 <li>یک فروشگاه بسازید و کلید API آن را نگهدارید.</li>
 <li>در کد برنامه برای تمام درخواست‌هایی که به سمت وب‌پی می‌فرستید:</li>
   <ul>
